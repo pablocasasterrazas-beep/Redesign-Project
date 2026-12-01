@@ -1,0 +1,221 @@
+/* CSS Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Global Styles */
+body {
+    background-color: #AEBAC4;
+    color: #020A14;
+    font-family: "Lora", serif;
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* Header */
+header {
+    background-color: #ffffff;
+    padding: 1rem;
+    text-align: center;
+}
+
+header img {
+    max-width: 250px;
+    margin: 0 auto;
+}
+
+.heart {
+    color: #E7F41F;
+    font-size: 2rem;
+}
+
+/* Navigation */
+nav {
+    background-color: #020A14;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+nav li {
+    display: flex;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 1rem 2rem;
+    font-family: "Oswald", sans-serif;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #fff;
+    color: #020A14;
+}
+
+/* Main Content */
+main {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 1rem;
+    border-radius: 10px;
+    text-align: center;
+}
+
+main .grid ul {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 5rem 10rem;
+    padding: 2rem;
+}
+
+main .heading {
+    font-size: 1.15rem;
+}
+
+#list {
+    font-family: "Oswald", sans-serif;
+    background-color: #fff;
+    border-color: #E7F41F;
+    border: 0.5rem solid #E7F41F;
+    padding: 1.25rem;
+    font-size: 1.25rem;
+    color: #020A14;
+} 
+
+/* Typography */
+h1, h2, h3 {
+    font-family: "Oswald", sans-serif;
+    color: #020A14;
+    margin-bottom: 1rem;
+}
+
+p {
+    margin-bottom: 1rem;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    background-color: #fff;
+    color: #020A14;
+    padding: 0.75rem 1.5rem;
+    text-decoration: none;
+    border-radius: 5px;
+    font-family: "Oswald", sans-serif;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #020A14;
+    color: #fff;
+}
+
+/* Footer */
+footer {
+    background-color: #7B8D96;
+    color: #ffffff;
+    text-align: center;
+    padding: none;
+}
+
+footer .info {
+    padding: none;
+    margin: none;
+}
+
+footer .time {
+    font-weight: bold;
+}
+
+footer .addy {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.and {
+    font-weight: bold;
+}
+
+footer a {
+    color: #fff;
+    text-decoration: none;
+    display: block;
+    margin: 0.4rem 0;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+
+/* Footer Buttons */
+footer button {
+    border: none;
+    background-color: #020A14;
+    color: #fff;
+    font-family: "Oswald", sans-serif;
+    font-size: 1.5rem;
+    margin: 2rem;
+    padding: 1.25rem;
+}
+
+/* Social Media Icons */
+.social {
+    margin-top: 1rem;
+}
+
+.social a {
+    display: inline-block;
+    margin: 0 0.4rem;
+}
+
+.social img {
+    width: 40px;
+    height: auto;
+    margin: 2rem;
+}
+
+
+/* Tablet */
+@media screen and (min-width: 768px) {
+
+    .addy,
+    .tel,
+    .copyright {
+        margin-bottom: 1.5rem;
+    }
+
+    .social img {
+        width: 50px;
+    }
+}
+
+/* Desktop */
+@media screen and (min-width: 1024px) {
+
+    header img {
+        max-width: 320px;
+    }
+
+    main {
+        padding: 2rem;
+    }
+}
